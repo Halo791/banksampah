@@ -37,9 +37,8 @@ const PredictBatteryHealthOutputSchema = z.object({
   warningMessage: z
     .string()
     .describe(
-      'A warning message if the battery health is below a certain threshold.
-' + '      If the healthScore is above the threshold, this should be an empty string.
-'
+      `A warning message if the battery health is below a certain threshold.
+      If the healthScore is above the threshold, this should be an empty string.`
     ),
 });
 export type PredictBatteryHealthOutput = z.infer<typeof PredictBatteryHealthOutputSchema>;
