@@ -10,11 +10,11 @@ import { devices as allDevices } from '@/lib/data';
 import type { Device } from '@/lib/types';
 import { Checkbox } from '../ui/checkbox';
 import { Label } from '../ui/label';
-import { Battery, SolarPanel, Thermometer } from 'lucide-react';
+import { Battery, Sun, Thermometer } from 'lucide-react';
 
 const deviceIcons = {
   Baterai: <Battery className="h-5 w-5 text-white" />,
-  'Panel Surya': <SolarPanel className="h-5 w-5 text-white" />,
+  'Panel Surya': <Sun className="h-5 w-5 text-white" />,
   Sensor: <Thermometer className="h-5 w-5 text-white" />,
 };
 
